@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T00:00:48.543Z",
+  "updated": "2026-12-20T01:00:44.095Z",
   "results": {
     "token": "ok",
     "vd": "ok",
@@ -9,11 +9,11 @@
   "kept": {
     "vd": 97,
     "cctv": 98,
-    "news": 6
+    "news": 5
   },
   "raw": {
     "vd": {
-      "tdxUpdateTime": "2026-12-20T07:59:30+08:00",
+      "tdxUpdateTime": "2026-12-20T09:00:31+08:00",
       "total": 1467,
       "has0090": 184,
       "kms": [
@@ -152,8 +152,8 @@
       "total": 2372
     },
     "news": {
-      "tdxUpdateTime": "2026-12-20T07:59:35+08:00",
-      "total": 128
+      "tdxUpdateTime": "2026-12-20T08:59:36+08:00",
+      "total": 126
     }
   }
 }
